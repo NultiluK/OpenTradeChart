@@ -17,6 +17,16 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname
 logger = logging.getLogger(__name__)
 
 
+class SafeStaticFiles(StaticFiles):
+    async def __call__(self, scope, receive, send):
+        # StaticFiles 仅支持 HTTP；对 websocket 请求直接关闭，避免抛出断言异常。
+        if scope.get("type") != "http":
+            if scope.get("type") == "websocket":
+                await send({"type": "websocket.close", "code": 1000})
+            return
+        await super().__call__(scope, receive, send)
+
+
 class AppState:
     def __init__(self) -> None:
         self.cache = CacheManager()
@@ -66,7 +76,7 @@ async def health():
 
 
 if FRONTEND_DIST.exists():
-    app.mount("/", StaticFiles(directory=str(FRONTEND_DIST), html=True), name="frontend")
+    app.mount("/", SafeStaticFiles(directory=str(FRONTEND_DIST), html=True), name="frontend")
 
 
 def main():

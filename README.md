@@ -13,6 +13,28 @@
 - **回测预留**：基于 Backtesting.py 的接口已就绪
 - **跨平台**：Windows / Linux 均可运行
 
+## 主要依赖库
+
+### 后端（Python）
+
+- `fastapi`：HTTP API 与 WebSocket 服务
+- `uvicorn[standard]`：ASGI 服务器
+- `aiosqlite`：异步 SQLite 存储（缓存与绘图数据）
+- `ccxt`：交易所行情接入（如 Binance）
+- `akshare`：A 股等本地金融数据源接入
+- `pydantic`：数据模型与参数校验
+- `pandas`：指标计算相关数据处理
+- `backtesting`：策略回测能力（接口已预留）
+- `pytest`、`pytest-asyncio`、`httpx`：测试与接口测试
+
+### 前端（TypeScript）
+
+- `klinecharts`：K 线图基础能力
+- `@klinecharts/pro`：专业图表组件与增强能力
+- `vite`：前端开发与构建工具
+- `typescript`：类型系统与工程化支持
+- `vitest`：前端单元测试
+
 ## 快速开始
 
 ### 安装依赖
