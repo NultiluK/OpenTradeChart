@@ -1,0 +1,73 @@
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773836566259_1","name":"parallelStraightLine"},"timestamp":1773836566874,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Delete","code":"Delete","selectedOverlayId":"overlay_1773836566259_1"},"timestamp":1773836589398,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:delete-overlay","message":"removing overlay","data":{"overlayId":"overlay_1773836566259_1"},"timestamp":1773836589398,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":null},"timestamp":1773836619860,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773836639673_1","name":"straightLine"},"timestamp":1773836640015,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":"overlay_1773836639673_1"},"timestamp":1773836687573,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773836639673_1","name":"straightLine"},"timestamp":1773836714527,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Delete","code":"Delete","selectedOverlayId":"overlay_1773836639673_1"},"timestamp":1773836716299,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:delete-overlay","message":"removing overlay","data":{"overlayId":"overlay_1773836639673_1"},"timestamp":1773836716299,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773836730610_1","name":"priceLine"},"timestamp":1773836731065,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"ArrowDown","code":"ArrowDown","selectedOverlayId":"overlay_1773836730610_1"},"timestamp":1773836735921,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"ArrowDown","code":"ArrowDown","selectedOverlayId":"overlay_1773836730610_1"},"timestamp":1773836736177,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":"overlay_1773836730610_1"},"timestamp":1773836792769,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838037796_1","name":"priceChannelLine"},"timestamp":1773838038130,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":null},"timestamp":1773838078357,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838045357_1","name":"circle"},"timestamp":1773838078358,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":"overlay_1773838045357_1"},"timestamp":1773838078740,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838088536_1","name":"xabcd"},"timestamp":1773838088933,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":null},"timestamp":1773838221512,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838224202_1","name":"horizontalStraightLine"},"timestamp":1773838224579,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Delete","code":"Delete","selectedOverlayId":"overlay_1773838224202_1"},"timestamp":1773838231127,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:delete-overlay","message":"removing overlay","data":{"overlayId":"overlay_1773838224202_1"},"timestamp":1773838231127,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":null},"timestamp":1773838236745,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838236140_1","name":"rect"},"timestamp":1773838236746,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Delete","code":"Delete","selectedOverlayId":"overlay_1773838236140_1"},"timestamp":1773838249299,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:delete-overlay","message":"removing overlay","data":{"overlayId":"overlay_1773838236140_1"},"timestamp":1773838249299,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":null},"timestamp":1773838437849,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838594382_1","name":"parallelStraightLine"},"timestamp":1773838594660,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Delete","code":"Delete","selectedOverlayId":"overlay_1773838594382_1"},"timestamp":1773838597713,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:delete-overlay","message":"removing overlay","data":{"overlayId":"overlay_1773838594382_1"},"timestamp":1773838597713,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":null},"timestamp":1773838730068,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":null},"timestamp":1773838848368,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773838879595_1","name":"fibonacciSpeedResistanceFan"},"timestamp":1773838879864,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":null},"timestamp":1773839465979,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Alt","code":"AltLeft","selectedOverlayId":null},"timestamp":1773839490814,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773839793899_1","name":"horizontalSegment"},"timestamp":1773839794563,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":"overlay_1773839793899_1"},"timestamp":1773839806548,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773839806205_1","name":"verticalStraightLine"},"timestamp":1773839806549,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":"overlay_1773839806205_1"},"timestamp":1773839809098,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773839855870_1","name":"horizontalStraightLine"},"timestamp":1773839856223,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onDeselected","message":"overlay deselected","data":{"previousId":"overlay_1773839855870_1"},"timestamp":1773839857747,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"Control","code":"ControlLeft","selectedOverlayId":null},"timestamp":1773839860082,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"s","code":"KeyS","selectedOverlayId":null},"timestamp":1773839860329,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773839870888_1","name":"horizontalStraightLine"},"timestamp":1773839871266,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773839892783_1","name":"horizontalRayLine"},"timestamp":1773839893123,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"BTC/USDT","count":0},"timestamp":1773839991268,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"BTC/USDT","count":0},"timestamp":1773839993866,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"BTC/USDT","count":1},"timestamp":1773840007572,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"TEST","count":2},"timestamp":1773840007610,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"EMPTY","count":0},"timestamp":1773840007613,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"TEST","count":2},"timestamp":1773840007616,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"BTC/USDT","count":0},"timestamp":1773840007619,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"save entry","data":{"symbol":"BTC/USDT","hasGetOverlays":true,"hasGetChartStore":false},"timestamp":1773840008619,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"before saveDrawings","data":{"symbol":"BTC/USDT","drawingsCount":1,"overlaysType":"object","overlaysKeys":["candle_pane"]},"timestamp":1773840008619,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"TEST","count":0},"timestamp":1773840007635,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"save entry","data":{"symbol":"TEST","hasGetOverlays":true,"hasGetChartStore":false},"timestamp":1773840009135,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"before saveDrawings","data":{"symbol":"TEST","drawingsCount":0,"overlaysType":"object","overlaysKeys":[]},"timestamp":1773840009135,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"MULTI_PANE","count":0},"timestamp":1773840007657,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"save entry","data":{"symbol":"MULTI_PANE","hasGetOverlays":true,"hasGetChartStore":false},"timestamp":1773840008657,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"before saveDrawings","data":{"symbol":"MULTI_PANE","drawingsCount":2,"overlaysType":"object","overlaysKeys":["candle_pane","sub_pane"]},"timestamp":1773840008657,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:keydown","message":"keydown event","data":{"key":"F5","code":"F5","selectedOverlayId":null},"timestamp":1773840326292,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"BTC/USDT","count":0},"timestamp":1773840327453,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"main.ts:onSelected","message":"overlay selected","data":{"overlayId":"overlay_1773840329553_1","name":"horizontalStraightLine"},"timestamp":1773840329985,"hypothesisId":"H3"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"save entry","data":{"symbol":"BTC/USDT","hasGetOverlays":false,"hasGetChartStore":true},"timestamp":1773840330989,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"before saveDrawings","data":{"symbol":"BTC/USDT","drawingsCount":1,"overlaysType":"array","overlaysKeys":["0"]},"timestamp":1773840330990,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"main.ts:switchSymbol","message":"before saveDrawingsNow","data":{"savingSymbol":"BTC/USDT","switchingTo":"ETH/BTC"},"timestamp":1773840335802,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"save entry","data":{"symbol":"BTC/USDT","hasGetOverlays":false,"hasGetChartStore":true},"timestamp":1773840335802,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"before saveDrawings","data":{"symbol":"BTC/USDT","drawingsCount":1,"overlaysType":"array","overlaysKeys":["0"]},"timestamp":1773840335803,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"ETH/BTC","count":0},"timestamp":1773840336701,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"main.ts:switchSymbol","message":"before saveDrawingsNow","data":{"savingSymbol":"ETH/BTC","switchingTo":"BTC/USDT"},"timestamp":1773840346656,"hypothesisId":"H4"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"save entry","data":{"symbol":"ETH/BTC","hasGetOverlays":false,"hasGetChartStore":true},"timestamp":1773840346656,"hypothesisId":"H1-H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:_performSave","message":"before saveDrawings","data":{"symbol":"ETH/BTC","drawingsCount":0,"overlaysType":"array","overlaysKeys":[]},"timestamp":1773840346656,"hypothesisId":"H2"}
+{"sessionId":"7e83b1","location":"drawingSync.ts:loadDrawings","message":"loaded from API","data":{"symbol":"BTC/USDT","count":1},"timestamp":1773840347576,"hypothesisId":"H4"}

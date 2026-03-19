@@ -1,0 +1,22 @@
+{
+  "name": "opentradechart-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@klinecharts/pro": "^0.1.1",
+    "klinecharts": "^9.8.10"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vite": "^6.3.5",
+    "vitest": "^4.1.0"
+  }
+}

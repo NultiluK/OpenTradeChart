@@ -1,0 +1,17 @@
+[
+  {
+    "id": "overlay_1773840329553_1",
+    "name": "horizontalStraightLine",
+    "points": [
+      {
+        "timestamp": 1771977600000,
+        "dataIndex": 478,
+        "value": 76028.06431129886
+      }
+    ],
+    "styles": {},
+    "lock": false,
+    "visible": true,
+    "extendData": {}
+  }
+]

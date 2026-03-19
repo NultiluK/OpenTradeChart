@@ -1,0 +1,30 @@
+[project]
+name = "opentradechart"
+version = "0.1.0"
+description = "Local TradingView - Python custom indicators, multi-source, multi-symbol charting"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "aiosqlite",
+    "ccxt",
+    "akshare",
+    "pydantic",
+    "pandas",
+    "backtesting",
+]
+
+[project.scripts]
+opentradechart = "backend.main:main"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
